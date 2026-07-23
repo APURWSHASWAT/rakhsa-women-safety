@@ -1,0 +1,6 @@
+{
+  "name": "RAKSHA - Women's Safety",
+  "description": "Complete production-ready Women's Safety App with SOS Emergency system, Live Location Sharing, Vehicle Journey Guard, Fake Call Simulator, Loud Siren, and Offline SMS Dispatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
